@@ -1,0 +1,6 @@
+{
+  "name": "Smart Campus - B.Tech College Information Portal",
+  "description": "An AI-powered B.Tech College Information Portal featuring academic departments, faculty directories, student portals, placement stats, campus facilities, events, gallery, and an intelligent Gemini AI college assistant with full admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
